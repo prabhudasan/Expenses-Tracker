@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Expense Tracker - Personal &amp; Official Finance</title>
+    <meta name="description" content="Personal &amp; Official Expense Tracker – Offline Desktop &amp; Mobile Application for tracking, categorizing, and analyzing finances." />
+    <meta name="theme-color" content="#0A66E5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Expense Tracker" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <meta property="og:title" content="Expense Tracker - Personal &amp; Official Finance" />
+    <meta property="og:description" content="Personal &amp; Official Expense Tracker – Offline Desktop &amp; Mobile Application for tracking, categorizing, and analyzing finances." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-Xtp0mm5j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index--K8Lf3Rz.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body class="liquid-canvas text-slate-900 dark:text-slate-100">
+    <div id="root"></div>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('expense_manager_settings_v1');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var pref = parsed && parsed.theme;
+          var mode = parsed && parsed.appMode === 'official' ? 'official' : 'personal';
+          var isDark = pref === 'dark';
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          }
+          if (mode === 'official') {
+            document.documentElement.classList.add('mode-official');
+          }
+          document.documentElement.setAttribute('data-app-mode', mode);
+          var themeMeta = document.querySelector('meta[name="theme-color"]');
+          if (themeMeta) {
+            themeMeta.setAttribute(
+              'content',
+              mode === 'official' ? (isDark ? '#090D0F' : '#0F766E') : (isDark ? '#090E1A' : '#0A66E5')
+            );
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>
+

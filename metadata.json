@@ -1,0 +1,6 @@
+{
+  "name": "Expense Manager",
+  "description": "Personal & Office Expense Tracker – Offline Application for tracking, categorizing, and analyzing expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background Rounded Shield / Icon Shape -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="url(#bg)" filter="url(#shadow)"/>
+
+  <!-- Inner Frame Accent -->
+  <rect x="48" y="48" width="416" height="416" rx="80" fill="none" stroke="#38bdf8" stroke-width="4" stroke-opacity="0.4"/>
+
+  <!-- Rupee Symbol Symbolizing Finance -->
+  <g fill="#ffffff">
+    <!-- Top Horizontal Bar -->
+    <rect x="140" y="140" width="232" height="36" rx="10"/>
+    <!-- Second Horizontal Bar -->
+    <rect x="140" y="200" width="232" height="36" rx="10"/>
+    <!-- Vertical Stem -->
+    <rect x="190" y="140" width="36" height="130" rx="6"/>
+    <!-- Semicircular Upper Loop -->
+    <path d="M 226 140 H 280 C 330 140 350 170 350 205 C 350 240 330 270 280 270 H 226 Z" fill="none" stroke="#ffffff" stroke-width="36" stroke-linecap="round"/>
+    <!-- Diagonal Leg -->
+    <path d="M 215 260 L 340 370" stroke="#ffffff" stroke-width="36" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom Accent Tag -->
+  <circle cx="390" cy="380" r="28" fill="#10b981" />
+  <polyline points="378,380 387,389 403,373" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
